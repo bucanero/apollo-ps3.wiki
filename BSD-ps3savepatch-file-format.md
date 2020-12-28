@@ -87,10 +87,13 @@ write at 0x43: 446966666963756C747
 ### -- Using Cheat Status --
 
 "Cheats Status" is detected in the cheat name.
+
 If the cheat name starts with `INFO:` the text is displayed in bold
+
 ~~If it contains the text "partial working" the text is displayed in orange
 If it contains the text "not working" the text is displayed in red
 If it contains the text "working" the text is displayed in blue~~
+
 Otherwise the text is displayed in black
 
 ```
@@ -114,8 +117,9 @@ Otherwise the text is displayed in black
 
 ### -- Using Labels and Groupings --
 
-`group:` -> The labels of patches that follow this label are grouped as child.
-`default:` -> The patch is checked by default.
+- `group:` -> The labels of patches that follow this label are grouped as child.
+- `default:` -> The patch is checked by default.
+
 ~~yellow: -> The label is displayed with yellow background.
 Other available colors are:
 cyan:
@@ -147,15 +151,15 @@ Example 1:
 set [hash]:md5
 ```
 `[hash]` is the variable. it can be any name. you can have many variables.
-md5 is a function
-the md5 hash is calculated for the current file, and stored in the variable `[hash]`
+`md5` is a function.
+The md5 hash is calculated for the current file, and stored in the variable `[hash]`
 
 Example 2:
 ```
 :SAVE.DAT
 set [crc32_of_file]:crc32
 ```
-same as the example 1, but stores the crc32 for SAVE.DAT. 
+same as the example 1, but stores the `crc32` for SAVE.DAT. 
 
 Example 3:
 ```
@@ -170,9 +174,9 @@ Example 4:
 set [anyname1]:read(0x100, (10)) 
 ```
 
-`read(offset, length)` is a function that reads n bytes from current file
-0x100 is the offset in hex
-(10) is the length in decimal
+- `read(offset, length)` is a function that reads n bytes from current file
+- `0x100` is the offset in hex
+- `(10)` is the length in decimal
 
 the example 4 reads 10 bytes starting from offset 0x100 and store them in the variable `[anyname1]`
 
