@@ -38,17 +38,13 @@ BSD supports the following :
 - sha1
 
 1. To find the offset, you must decrypt the original files using BSD.
-2. To calculate the crc32 of the data file (you can use Aldo's PS3 Game Integrity Tool or HashTab).
-
-   - http://www.aldostools.org/ps3_game_integrity.zip
-   - http://implbits.com/products/hashtab/
-
+2. To calculate the crc32 of the data file (you can use Aldo's [PS3 Game Integrity Tool](https://github.com/bucanero/apollo-ps3/files/5719668/ps3_game_integrity.zip) or [HashTab](http://implbits.com/products/hashtab/)).
 3. Then search for these bytes in the dependency file with a hex editor to find the offset.
 4. The `set [variable]:crc32` usually (but not always) goes at the end of the patches.
 
 **Note:** These methods will/may not work for other saves that have a checksum.
 
-There are number of tools out there that could assist in finding the checksum information. One such tool is Algorithm Tool It is for the XBOX community. But it also kinda works for use.
+There are number of tools out there that could assist in finding the checksum information. One such tool is [Algorithm Tool](https://github.com/bucanero/apollo-ps3/files/5719689/Algorithm.Tool.zip) It is for the XBOX community. But it also kinda works for use.
 
 - http://www.mediafire.com/?42ofv5145af333p
 
