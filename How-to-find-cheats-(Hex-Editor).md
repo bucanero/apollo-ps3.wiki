@@ -13,10 +13,9 @@ After watching these videos, if you are wondering how you can apply this knowled
 Now you need to know what you want to change in your game.
 
 Example in-game:
-Upgrade Points - 12
-But you want to change it to 99.
+- Upgrade Points - `12`, but you want to change it to `99`.
 
-In Windows Calculator make sure the radio button is in “Dec”, now key in 12. Change the radio button to “Hex”. You will get “C” or in other words “0C”. In the HEX editor search for “0C”. You will most likely get many search results or just one. It depends. Look at the value before and after the region of the search results. If you are sure that it could be the value. You can change it to 99. But you can’t just type 99. It has to be in HEX. Which is “63″.
+In Windows Calculator make sure the radio button is in “Dec”, now key in `12`. Change the radio button to “Hex”. You will get `C` or in other words `0C`. In the HEX editor search for `0C`. You will most likely get many search results or just one. It depends. Look at the value before and after the region of the search results. If you are sure that it could be the value. You can change it to 99. But you can’t just type `99`. It has to be in HEX. Which is `63`.
 
 4. After editing and saving, return back to BSD.
 5. Encrypt PFD
