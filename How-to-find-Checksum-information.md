@@ -2,7 +2,7 @@ Originally by Ginger from [ps3cheating.net](http://web.archive.org/web/201308171
 
 Every PS3 save data is different. Some save has checksum and some don't. To further complicate the process, every checksum is different also. There is still many unknown checksum information. Until there are known and converted to BSD format, the cheats will not work.
 
-Let take [GoldenEye 007: Reloaded BLUS30755](https://github.com/bucanero/apollo-ps3/blob/master/appdata/unsupported/BLUS30755.ps3savepatch) as an example. Let's find checksum information for this save.
+Let's take [GoldenEye 007: Reloaded BLUS30755](https://github.com/bucanero/apollo-ps3/blob/master/appdata/BLUS30755.ps3savepatch) as an example. Let's find checksum information for this save.
 
 How did we get
 ```
@@ -58,7 +58,7 @@ set range:0x8,0x60BF
 set [crc]:crc32big
 write at 0x4:[crc]
 ```
-Mini-guide from @aldostools
+Mini-guide from [aldostools](https://github.com/aldostools)
 
 1. I started [Algorithm Tool](http://www.mediafire.com/?42ofv5145af333p), and opened the PAYLOAD file from the save folder.
 2. Select: unknown hash, uncheck Single Algorithm Search, Start 0, +Position 1, Quick Search, Stop at First Result
