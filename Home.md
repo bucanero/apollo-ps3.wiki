@@ -2,7 +2,7 @@
 
 ## Formats
 
-- [BSD .savepatch file format](BSD-ps3savepatch-file-format)
+- [BSD .savepatch file format](BSD-savepatch-file-format)
 - [Game Genie code format](Game-Genie-code-format)
 
 ## Cheats
